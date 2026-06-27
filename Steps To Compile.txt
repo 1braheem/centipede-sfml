@@ -1,0 +1,20 @@
+Requirements For Compiling (Only need to be run once):
+
+	1) Install GNU G++ Compiler:
+	sudo apt-get install g++
+
+	2) Install SFML:
+	sudo apt-get install libsfml-dev
+
+Compilation Commands For SFML 2 On Linux (In Order):
+	
+	1) g++ -std=c++11 -c Centipede.cpp
+	2) g++ Centipede.o -o sfml-app -lsfml-graphics -lsfml-audio -lsfml-window -lsfml-system
+
+Compilation Command For SFML 3 On macOS Homebrew:
+
+	1) g++ -std=c++17 Centipede.cpp -I/opt/homebrew/include -L/opt/homebrew/lib -o sfml-app -lsfml-graphics -lsfml-audio -lsfml-window -lsfml-system
+
+Running The Game:
+	
+	3) ./sfml-app
